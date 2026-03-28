@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 --version)",
+      "WebFetch(domain:open-meteo.com)",
+      "WebFetch(domain:api.open-meteo.com)"
+    ]
+  }
+}
